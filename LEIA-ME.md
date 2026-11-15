@@ -1,7 +1,7 @@
 # 062 Cam
 
 Câmera da 062 Fish controlada por voz, offline, que grava mesmo com a tela bloqueada.
-Desenvolvido por Wendel Emílio de Souza Matias — oficial.respostas@gmail.com
+Desenvolvido por Wendel Trindade — oficial.respostas@gmail.com
 
 ## Comandos de voz
 - "gravar" — começa a gravar (com os segundos de pré-gravação)
